@@ -53,3 +53,21 @@ cmake -S test/host -B build-host
 cmake --build build-host
 ./build-host/smartface_tests
 ```
+## Demo Video
+
+https://github.com/user-attachments/assets/8b210a68-50d9-4aad-9097-7e7f8bd9b846
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
